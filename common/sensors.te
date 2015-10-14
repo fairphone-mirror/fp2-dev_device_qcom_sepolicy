@@ -35,6 +35,7 @@ allow sensors persist_file:dir r_dir_perms;
 allow sensors sensors_persist_file:dir create_dir_perms;
 allow sensors sensors_persist_file:file create_file_perms;
 allow sensors persist_sns_file:file { read write open getattr };
+allow sensors persist_phoneid_file:file { read write open getattr };
 
 # Access to execmem
 allow sensors self:process execmem;
