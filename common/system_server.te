@@ -123,3 +123,7 @@ unix_socket_send(system_server, seempdw, seempd)
 
 # allow tethering to access dhcp leases
 r_dir_file(system_server, dhcp_data_file)
+
+#allow reading of usb sysfs to query hvdcp state
+allow system_server sysfs_usb_supply:dir { search };
+allow system_server sysfs_usb_supply:file r_file_perms;
