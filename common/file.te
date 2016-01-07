@@ -28,7 +28,6 @@ type persist_file, file_type;
 type persist_data_file, file_type;
 type persist_drm_file, file_type;
 type persist_sns_file, file_type;
-type persist_phoneid_file, file_type;
 type data_qsee_file, file_type;
 
 type diag_data_file, file_type, data_file_type;
