@@ -52,3 +52,6 @@ netmgr_socket(location);
 
 #Allow access to properties
 set_prop(location, location_prop);
+
+allow location permission_service:service_manager find;
+

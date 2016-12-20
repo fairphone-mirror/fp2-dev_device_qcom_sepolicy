@@ -65,3 +65,4 @@ allow mm-qcamerad graphics_device:chr_file rw_file_perms;
 unix_socket_connect(mm-qcamerad, property, init)
 
 #allow mm-qcamerad system_data_file:file { write create open };
+allow mm-qcamerad sensors_socket:sock_file read;

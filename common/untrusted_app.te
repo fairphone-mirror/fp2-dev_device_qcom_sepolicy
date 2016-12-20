@@ -14,6 +14,10 @@ userdebug_or_eng(`
 # for finding wbc_service
 allow untrusted_app wbc_service:service_manager find;
 
+allow untrusted_app init:dir getattr;
+allow untrusted_app kernel:dir getattr;
+allow untrusted_app proc_sysrq:file getattr;
+
 # using binder call
 userdebug_or_eng(`
   allow untrusted_app improve_touch_service:service_manager find;
