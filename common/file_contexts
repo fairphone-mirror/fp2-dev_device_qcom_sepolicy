@@ -319,8 +319,12 @@
 
 ###################################
 # etc files
-#
 /etc/firmware/hbtp/*                                                u:object_r:hbtp_cfg_file:s0
+
+###################################
+# persist sensor sns.reg file
+#
+/persist/sns.reg                                                      u:object_r:persist_sns_file:s0
 
 ###################################
 # adsp files
