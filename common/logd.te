@@ -1,2 +1,1 @@
-allow logd unlabeled:dir search;
 r_dir_file(logd, location_app)
