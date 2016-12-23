@@ -30,7 +30,3 @@ allow shell persist_file:file r_file_perms;
 
 # allow read access for shell
 r_dir_file(shell, RIDL_data_file)
-
-allow shell persist_drm_file:dir getattr;
-allow shell persist_usf_file:dir getattr;
-allow shell sensors_persist_file:dir getattr;
