@@ -110,6 +110,8 @@ allow qti_init_shell sysfs_socinfo:file write;
 
 # Check if /dev/sensors or /dev/msm_dsps present
 allow qti_init_shell sensors_data_file:dir r_dir_perms;
+allow qti_init_shell sensors_data_file:file setattr;
+allow qti_init_shell sensors_data_file:dir setattr;
 allow qti_init_shell sensors_device:chr_file r_file_perms;
 
 # To start sensors for DSPS enabled platforms
