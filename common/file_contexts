@@ -327,6 +327,11 @@
 /persist/sns.reg                                                      u:object_r:persist_sns_file:s0
 
 ###################################
+# persist board date file
+#
+/persist/board_date.bin                                             u:object_r:persist_board_date_file:s0
+
+###################################
 # adsp files
 #
 /dsp(/.*)?                                                          u:object_r:adsprpcd_file:s0
