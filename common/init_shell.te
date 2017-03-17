@@ -166,3 +166,5 @@ allow qti_init_shell sysfs_battery_supply:file { r_file_perms setattr };
 # usf
 allow qti_init_shell usf_device:chr_file getattr;
 allow qti_init_shell usf_device:chr_file setattr;
+
+qmux_socket(qti_init_shell);
