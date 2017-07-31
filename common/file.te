@@ -33,6 +33,7 @@ type persist_data_file, file_type;
 type persist_drm_file, file_type;
 type persist_sns_file, file_type;
 type persist_board_date_file, file_type;
+type persist_phoneid_file, file_type;
 type data_qsee_file, file_type;
 type seemp_file, file_type;
 

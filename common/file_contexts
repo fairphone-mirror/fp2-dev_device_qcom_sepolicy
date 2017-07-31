@@ -332,6 +332,12 @@
 /persist/board_date.bin                                             u:object_r:persist_board_date_file:s0
 
 ###################################
+# Assembly number file
+#
+/persist/phoneid.bin                                                u:object_r:persist_phoneid_file:s0
+
+
+###################################
 # adsp files
 #
 /dsp(/.*)?                                                          u:object_r:adsprpcd_file:s0
